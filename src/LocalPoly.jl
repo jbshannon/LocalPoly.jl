@@ -17,6 +17,7 @@ using StaticArrays
 using StatsBase
 
 import Base.show
+import StatsBase: confint
 
 export linear_binning, linear_binning!, gridnodes
 export plugin_bandwidth
