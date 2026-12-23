@@ -20,4 +20,5 @@ using Test
     include("kernels.jl")
     include("binning.jl")
     include("regressions.jl")
+    include("confint.jl")
 end
